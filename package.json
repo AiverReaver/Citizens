@@ -1,0 +1,19 @@
+{
+  "name": "stuck",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "description": "STUCK — a political satire bullet-hell survival game (prototype)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "phaser": "^3.80.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5",
+    "vite": "^5.2.0"
+  }
+}
